@@ -57,6 +57,11 @@
     role: Engineering Intern
 - group: Teaching Experience
   items:
+  - name: Qubit x Qubit Foundations of Quantum Computing Course
+    url: https://www.qubitbyqubit.org/
+    dates: Fall 2026
+    role: Lead Co-Instructor
+    collaborators: 'Taught with: Amir Karamlou'
   - name: UC Berkeley CS 191A · Introduction to Quantum Computing
     dates: Fall 2026
     role: Teaching Assistant
