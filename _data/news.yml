@@ -1,3 +1,8 @@
+- date: '2026-11-18'
+  text: 'I gave a lightning talk on my recent work on depth-optimal quantum compilation at the <a href="https://simons.berkeley.edu/workshops/5th-annual-quantum-industry-day-2026" target="_blank" rel="noopener">Simons Insitute Quantum Industry Day 2026</a>.'
+  links:
+  - label: Slides
+    url: https://drive.google.com/file/d/1x-fXxqTLzN66DerEaaeJ42Uh2Fe-o0ip/view?usp=sharing
 - date: '2026-11-05'
   text: 'I gave an invited talk on my recent work on depth-optimal quantum compilation at the <a href="https://uwaterloo.ca/institute-for-quantum-computing/events/iqc-math-and-cs-seminar-featuring-francisca-vasconcelos" target="_blank" rel="noopener">UWaterloo IQC Math and TCS Seminar</a>.'
   links:
