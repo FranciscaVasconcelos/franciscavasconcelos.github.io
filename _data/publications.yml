@@ -13,6 +13,9 @@
   category: preprint
   topic: Quantum Algorithms
   selected: true
+  presentations:
+  - name: QIP 2027
+    url: https://qipconference.org/2027/
   image: /assets/img/publications/sdp_dequantize.png
   links:
   - label: arXiv
@@ -25,6 +28,9 @@
   category: preprint
   topic: QAC^0
   selected: true
+  presentations:
+  - name: QIP 2027
+    url: https://qipconference.org/2027/
   image: /assets/img/publications/depth-optimal-compilation.png
   links:
   - label: arXiv
