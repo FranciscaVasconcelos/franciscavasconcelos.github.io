@@ -1,3 +1,26 @@
+- title: How OpenAI Proved Parity ∉ QAC<sup>0</sup> and the State of Quantum Circuit Complexity
+  authors: Daniel Grier*, Jackson Morris*, and <strong>Francisca Vasconcelos*</strong>
+  venue: AI Exposition
+  year: 2026
+  sort_date: '2026-12-08'
+  category: ai-exposition
+  topic: QAC^0
+  selected: false
+  image: /assets/img/publications/localization.png
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.13040
+- title: A Personal Reflection on Parity ∉ QAC<sup>0</sup>
+  authors: <strong>Francisca Vasconcelos</strong>
+  venue: Note
+  year: 2026
+  sort_date: '2026-12-08'
+  category: note
+  topic: QAC^0
+  selected: false
+  links:
+  - label: PDF
+    url: /assets/pdf/QAC0_statement.pdf
 - title: 'Solving Sparse SDPs in Sublinear Time: A Classical Algorithm Inspired by the Quantum OR Lemma'
   authors: Fernando G.S.L. Brandão*, Alexander M. Dalzell*, András Gilyén*, and <strong>Francisca Vasconcelos*</strong>
   author_links:

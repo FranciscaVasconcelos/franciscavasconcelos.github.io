@@ -67,7 +67,7 @@ Add a new item to `_data/publications.yml`:
   venue: "Conference or journal"
   year: 2026
   sort_date: "2026-05-01"  # controls the reverse-chronological view
-  category: "conference"   # note, preprint, conference, journal, article, thesis
+  category: "conference"   # note, preprint, conference, journal, ai-exposition, article, thesis
   topic: "Quantum Algorithms" # QAC^0, Quantum Algorithms, Machine Learning,
                               # Quantum Hardware, Philosophy, or Miscellaneous
   selected: true            # appears on the home page if true
@@ -86,6 +86,8 @@ Add a new item to `_data/publications.yml`:
     - label: "Proceedings"
       url: "https://..."
 ```
+
+Use `category: "ai-exposition"` and `venue: "AI Exposition"` to add an entry to the AI Exposition section.
 
 Author links are optional. The `name` field should exactly match the text in the `authors` string, excluding symbols like `*` unless you want the symbol to be part of the clickable text. The URL can be a personal homepage, lab/institution profile, or scholar page.
 

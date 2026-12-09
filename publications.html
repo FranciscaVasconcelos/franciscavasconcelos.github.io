@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
-{% assign category_order = "preprint|conference|journal|note|article|thesis" | split: "|" %}
+{% assign category_order = "preprint|conference|journal|ai-exposition|note|article|thesis" | split: "|" %}
 {% assign topic_order = "QAC^0|Quantum Algorithms|Machine Learning|Quantum Hardware|Philosophy|Miscellaneous" | split: "|" %}
 {% assign pubs_by_date = site.data.publications | sort: "sort_date" | reverse %}
 
@@ -29,7 +29,7 @@ permalink: /publications/
 {% for category in category_order %}
 {% assign pubs = site.data.publications | where: "category", category %}
 {% if pubs.size > 0 %}
-{% capture category_label %}{% case category %}{% when "note" %}Notes{% when "preprint" %}Preprints{% when "conference" %}Conference papers{% when "journal" %}Journal articles{% when "article" %}Articles + essays{% when "thesis" %}Theses{% else %}{{ category }}{% endcase %}{% endcapture %}
+{% capture category_label %}{% case category %}{% when "note" %}Notes{% when "preprint" %}Preprints{% when "conference" %}Conference papers{% when "journal" %}Journal articles{% when "ai-exposition" %}AI Exposition{% when "article" %}Articles + essays{% when "thesis" %}Theses{% else %}{{ category }}{% endcase %}{% endcapture %}
   <section class="section-block publication-section" id="{{ category }}">
     <p class="section-label">{{ category_label | strip }}</p>
     <div class="pub-list">
