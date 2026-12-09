@@ -47,6 +47,23 @@ title: Home
 
 {% include fellowships.html items=site.data.fellowships %}
 
+{% assign ai_perspectives = site.data.publications | where: "ai_perspective", true %}
+{% if ai_perspectives.size > 0 %}
+<section class="section-block" id="ai-exposition-and-perspectives">
+  <div class="section-heading-row">
+    <div>
+      <h2>AI Exposition and Perspectives</h2>
+    </div>
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">all publications</a>
+  </div>
+  <div class="pub-list compact-list">
+    {% for pub in ai_perspectives %}
+      {% include publication.html pub=pub compact=true %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 <section class="section-block">
   <div class="section-heading-row">
     <div>

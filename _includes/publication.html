@@ -19,7 +19,7 @@
     {% endif %}
     <p class="pub-authors">{{ authors_html }}</p>
     <p class="pub-meta">
-      {% if pub.category == "preprint" or pub.category == "note" or pub.category == "ai-exposition" %}
+      {% if pub.highlight_venue == false or pub.category == "preprint" or pub.category == "note" or pub.category == "ai-exposition" %}
         {{ pub.venue }}{% if pub.year %}, {{ pub.year }}{% endif %}
       {% else %}
         <span class="pub-venue-highlight">{{ pub.venue }}</span>{% if pub.year %}, {{ pub.year }}{% endif %}

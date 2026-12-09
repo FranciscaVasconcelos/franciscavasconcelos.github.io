@@ -70,7 +70,7 @@ Add a new item to `_data/publications.yml`:
   category: "conference"   # note, preprint, conference, journal, ai-exposition, article, thesis
   topic: "Quantum Algorithms" # QAC^0, Quantum Algorithms, Machine Learning,
                               # Quantum Hardware, Philosophy, or Miscellaneous
-  selected: true            # appears on the home page if true
+  selected: true            # appears in homepage Selected Publications if true
   image: "/assets/img/publications/example.png"
   presentations:            # optional: talk/conference chips below the main venue
     - name: "QIP 2026"
@@ -88,6 +88,10 @@ Add a new item to `_data/publications.yml`:
 ```
 
 Use `category: "ai-exposition"` and `venue: "AI Exposition"` to add an entry to the AI Exposition section.
+
+Use `category: "note"` and `venue: "Technical Note"` for Technical Notes. Personal essays use `category: "article"` and appear under Articles + essays.
+
+For a personal reflection, use `venue: "Reflection"` and `highlight_venue: false` to display its label without the bold red venue styling.
 
 Author links are optional. The `name` field should exactly match the text in the `authors` string, excluding symbols like `*` unless you want the symbol to be part of the clickable text. The URL can be a personal homepage, lab/institution profile, or scholar page.
 
@@ -144,7 +148,9 @@ This should make the website easy to maintain for years without following upstre
 
 ### Homepage selected publications
 
-The homepage shows every publication in `_data/publications.yml` with `selected: true`, sorted by `sort_date` from newest to oldest. To add or remove a paper from the homepage, edit only the `selected:` field.
+The homepage Selected Publications section shows every publication in `_data/publications.yml` with `selected: true`, sorted by `sort_date` from newest to oldest. To add or remove a paper from this section, edit only the `selected:` field.
+
+The AI Exposition and Perspectives section appears directly above Selected Publications and uses the same compact publication cards. Set `ai_perspective: true` on an entry to include it here, in data-file order. The parity exposition and personal reflection use this flag with `selected: false`.
 
 
 ### Editing the homepage affiliations section

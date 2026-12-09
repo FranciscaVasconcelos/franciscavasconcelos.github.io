@@ -29,7 +29,7 @@ permalink: /publications/
 {% for category in category_order %}
 {% assign pubs = site.data.publications | where: "category", category %}
 {% if pubs.size > 0 %}
-{% capture category_label %}{% case category %}{% when "note" %}Notes{% when "preprint" %}Preprints{% when "conference" %}Conference papers{% when "journal" %}Journal articles{% when "ai-exposition" %}AI Exposition{% when "article" %}Articles + essays{% when "thesis" %}Theses{% else %}{{ category }}{% endcase %}{% endcapture %}
+{% capture category_label %}{% case category %}{% when "note" %}Technical Notes{% when "preprint" %}Preprints{% when "conference" %}Conference papers{% when "journal" %}Journal articles{% when "ai-exposition" %}AI Exposition{% when "article" %}Articles + essays{% when "thesis" %}Theses{% else %}{{ category }}{% endcase %}{% endcapture %}
   <section class="section-block publication-section" id="{{ category }}">
     <p class="section-label">{{ category_label | strip }}</p>
     <div class="pub-list">

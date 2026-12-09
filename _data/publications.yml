@@ -6,18 +6,22 @@
   category: ai-exposition
   topic: QAC^0
   selected: false
+  ai_perspective: true
   image: /assets/img/publications/localization.png
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2612.13040
 - title: A Personal Reflection on Parity ∉ QAC<sup>0</sup>
   authors: <strong>Francisca Vasconcelos</strong>
-  venue: Note
+  venue: Reflection
+  highlight_venue: false
   year: 2026
   sort_date: '2026-12-08'
-  category: note
+  category: article
   topic: QAC^0
   selected: false
+  ai_perspective: true
+  image: /assets/img/publications/personalQAC0.png
   links:
   - label: PDF
     url: /assets/pdf/QAC0_statement.pdf
@@ -60,7 +64,7 @@
     url: https://arxiv.org/abs/2609.34659
 - title: 2-Fold Forrelation is in QAC<sup>0</sup>
   authors: <strong>Francisca Vasconcelos</strong>
-  venue: Note
+  venue: Technical Note
   year: 2026
   sort_date: '2026-09-07'
   category: note
